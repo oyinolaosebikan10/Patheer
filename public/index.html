@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A career guidance companion for students and graduates.">
+  <title>Patheer | Find Your Career Path</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="mobile-brand-bar" aria-label="Patheer">
+    <span>Patheer<span class="brand-dot">.</span></span>
+    <span class="mobile-brand-label">CAREER INTELLIGENCE</span>
+  </div>
+  <main class="app-shell">
+    <section class="intro-panel" aria-labelledby="intro-title">
+      <a class="brand" href="#" aria-label="Patheer home">
+        <span class="brand-name">Patheer</span>
+        <span class="brand-tagline">CAREER INTELLIGENCE</span>
+      </a>
+
+      <div class="intro-copy">
+        <p class="eyebrow">YOUR CAREER COMPANION</p>
+        <h1 id="intro-title">Find a path that feels like <em>you.</em></h1>
+        <p class="intro-text">Explore courses, discover career possibilities, and take your next step with confidence.</p>
+      </div>
+
+      <div class="trust-points" aria-label="What Patheer can help with">
+        <div><span aria-hidden="true">✓</span> Course and career exploration</div>
+        <div><span aria-hidden="true">✓</span> Skills and career roadmaps</div>
+        <div><span aria-hidden="true">✓</span> Clear next-step guidance</div>
+      </div>
+
+      <p class="panel-footer">Built for curious students and ambitious graduates.</p>
+    </section>
+
+    <section class="chat-panel" aria-label="Career guidance chat">
+      <header class="chat-header">
+        <div class="advisor-avatar" aria-hidden="true">P</div>
+        <div class="chat-header-text">
+          <p class="status"><span></span> Patheer AI online</p>
+          <h2>How can I guide you today?</h2>
+        </div>
+        <div class="view-tabs" role="tablist" aria-label="View mode">
+          <button type="button" class="view-tab active" data-view="chat" role="tab" aria-selected="true">Chat</button>
+          <button type="button" class="view-tab" data-view="browse" role="tab" aria-selected="false">Browse</button>
+          <button type="button" class="view-tab" data-view="saved" role="tab" aria-selected="false">Saved</button>
+        </div>
+      </header>
+
+      <div id="chat-box" class="chat-box" aria-live="polite">
+        <div class="bot-message welcome-message">
+          <p class="message-label">PATHEER</p>
+          <p>Welcome! I'm Patheer, your AI career advisor. Tell me a course, career, or interest, and i'll help you explore your options, requirements, salaries and future opportunities.</p>
+        </div>
+
+        <section class="prompt-section" aria-label="Suggested questions">
+          <p>Try one of these to begin</p>
+          <div class="prompt-grid">
+            <button class="prompt-card" type="button" data-prompt="Computer Science"><span>⌘</span> Explore Computer Science</button>
+            <button class="prompt-card" type="button" data-prompt="Medicine and Surgery"><span>✚</span> Explore Medicine</button>
+            <button class="prompt-card" type="button" data-prompt="Accounting"><span>₦</span> Explore Accounting</button>
+            <button class="prompt-card" type="button" data-prompt="What career path should I explore?"><span>↗</span> Help me choose a path</button>
+          </div>
+        </section>
+      </div>
+
+      <div id="browse-panel" class="browse-panel" hidden>
+        <div class="browse-filters" id="browse-filters" role="group" aria-label="Filter by category"></div>
+        <p class="browse-count" id="browse-count"></p>
+        <div class="browse-grid" id="browse-grid"></div>
+      </div>
+
+      <div id="saved-panel" class="browse-panel" hidden>
+        <p class="browse-count" id="saved-count"></p>
+        <div class="browse-grid" id="saved-grid"></div>
+      </div>
+
+      <form class="input-area" id="chat-form">
+        <label class="sr-only" for="user-input">Your career question</label>
+        <input type="text" id="user-input" placeholder="Ask about a course, career, or next step…" autocomplete="off">
+        <button type="submit" class="send-button" aria-label="Send message">
+          <span>Send</span><span aria-hidden="true">↑</span>
+        </button>
+      </form>
+      <p class="privacy-note">Patheer is for exploration—always verify requirements with your institution or professional body.</p>
+    </section>
+  </main>
+
+  <script src="careerData.js?v=8"></script>
+  <script src="script.js?v=8"></script>
+</body>
+</html>
